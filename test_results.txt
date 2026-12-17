@@ -1,0 +1,8 @@
+PASS: geometry and synthetic marker detection
+PASS: clear lane; simulated time=65.60000000000001; ball=[1.000e-03 1.548e+00]
+PASS: opponent blocks goal; simulated time=121.80000000000001; ball=[0.005 1.543]
+PASS: ball close to opponent; simulated time=82.9; ball=[-0.04   1.549]
+PASS: offset ball; simulated time=58.800000000000004; ball=[-0.044  1.541]
+PASS: car initially ahead of ball; simulated time=77.0; ball=[0.002 1.546]
+PASS: opponent changes position; simulated time=79.60000000000001; ball=[0.002 1.54 ]
+PASS: installer preserves prior scripts (mock project)
